@@ -6,8 +6,8 @@ public class DataTypes {
 
 		System.out.println("Hello World, this is Rasel");
 		
-		int a = 54512581;
-		int b = 8458745;
+		int a = 54518;
+		int b = 84587;
 		
 		int c = a+b;
 		
