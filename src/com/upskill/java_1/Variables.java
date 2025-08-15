@@ -36,5 +36,11 @@ public class Variables {
 		String county = "Fairfield";
 		System.out.println(city);
 	}
+	
+	public void PA(){
+		String city = "Philadelphia";					//Local variable - variables declared in methods
+		String county = "Phili";
+		System.out.println(city);
+	}
 
 }
